@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Mahira | From Shameel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #020617; 
+            color: #e2e8f0; 
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        
+        .starry-bg {
+            background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+
+        /* Animations */
+        .fade-up {
+            animation: fadeUp 1.5s ease forwards;
+            opacity: 0;
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .night-glow {
+            box-shadow: 0 0 20px rgba(148, 163, 184, 0.1);
+        }
+
+        canvas {
+            touch-action: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-slate-800">
+
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center glass border-none">
+        <div class="text-xl tracking-[0.3em] serif italic text-slate-300">SHAMEEL</div>
+        <div class="hidden md:flex space-x-8 text-[10px] uppercase tracking-[0.25em] font-light text-slate-500">
+            <a href="#home" class="hover:text-white transition">Home</a>
+            <a href="#journey" class="hover:text-white transition">The Gap</a>
+            <a href="#letter" class="hover:text-white transition">The Night</a>
+            <a href="#archive" class="hover:text-white transition">Memory</a>
+            <a href="#final" class="hover:text-white transition">Prayer</a>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center starry-bg">
+        <div class="absolute inset-0 opacity-30 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
+        <div class="relative z-10 text-center px-6 fade-up">
+            <h1 class="text-4xl md:text-6xl mb-4 italic text-slate-200">Two Worlds, One Heartbreak</h1>
+            <p class="text-slate-500 tracking-[0.5em] uppercase text-[10px] mb-12">The distance between us is no longer just miles</p>
+            
+            <div class="max-w-2xl mx-auto py-10 border-y border-slate-900">
+                <p class="text-xl md:text-2xl leading-relaxed text-slate-300 serif italic px-4">
+                    "Usey kehna ki palke'n bikhra kar intezar na kare,<br>
+                    Mohabbat mein badalte hue lehje aksar ghar ujaad dete hain."
+                </p>
+                <p class="mt-6 text-slate-600 text-xs tracking-widest">— For Mahira</p>
+            </div>
+        </div>
+        <div class="absolute bottom-10 animate-bounce">
+            <i data-lucide="chevron-down" class="text-slate-700"></i>
+        </div>
+    </section>
+
+    <section id="journey" class="min-h-screen py-32 px-6 flex items-center bg-slate-950">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-20">
+            <div class="space-y-10">
+                <h2 class="text-3xl md:text-5xl serif">The Gaps We Carried</h2>
+                <div class="w-20 h-px bg-slate-800"></div>
+                <p class="text-slate-400 leading-relaxed text-lg serif italic">
+                    "We exist in the spaces between countries and the verses of different prayers. Once, those gaps were where our love breathed. Now, they are the canyons where my voice echoes and returns to me unheard."
+                </p>
+                <div class="space-y-6">
+                    <div class="p-6 glass rounded-lg flex items-center space-x-6 group hover:border-slate-700 transition">
+                        <i data-lucide="globe" class="text-slate-600 group-hover:text-slate-300"></i>
+                        <span class="text-sm tracking-widest uppercase">The Country Gap</span>
+                    </div>
+                    <div class="p-6 glass rounded-lg flex items-center space-x-6 group hover:border-slate-700 transition">
+                        <i data-lucide="moon" class="text-slate-600 group-hover:text-slate-300"></i>
+                        <span class="text-sm tracking-widest uppercase">The Religion Gap</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center justify-center">
+                <div class="w-full h-96 border border-slate-900 rounded-full flex flex-col items-center justify-center p-12 text-center relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-slate-900 opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <p class="text-slate-600 italic group-hover:text-slate-400 transition">"Mahira, your silence is the map I can no longer read."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="letter" class="min-h-screen py-32 bg-black flex items-center justify-center relative">
+        <div class="max-w-3xl w-full mx-auto px-6">
+            <div class="bg-[#050505] p-10 md:p-20 border border-slate-900 night-glow relative">
+                <i data-lucide="wind" class="absolute top-10 right-10 text-slate-800 opacity-20"></i>
+                <h3 class="text-2xl serif mb-10 text-slate-400 italic">To the one who left me awake...</h3>
+                <div class="text-slate-300 leading-loose space-y-8 serif text-lg opacity-80">
+                    <p>I didn't sleep last night. The hours between 2 AM and dawn are the longest when your heart is heavy with the weight of someone's coldness.</p>
+                    <p>Your behavior lately... it’s a language I don’t understand. It’s rude, it’s sharp, and it cuts through the years we spent bridging our worlds. I see the shadows of another person in your life, even if I don't want to believe it. Only God knows the truth, but my soul feels the shift.</p>
+                    <p>I am hurt, Mahira. Truly, deeply hurt. Not just by the distance, but by the person you are choosing to become when you speak to me now.</p>
+                    <div class="pt-10 border-t border-slate-900">
+                        <p class="text-white not-italic tracking-[0.4em] text-xs">SHAMEEL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="archive" class="min-h-screen py-32 bg-slate-950 px-6 text-center">
+        <h2 class="text-3xl serif italic mb-4">The Archive of Fading Echoes</h2>
+        <p class="text-slate-600 text-xs uppercase tracking-[0.3em] mb-20">Hover to see what we are losing</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+            <div class="relative group h-[450px] overflow-hidden glass rounded-xl cursor-crosshair">
+                <div class="absolute inset-0 flex items-center justify-center p-8 transition-opacity duration-1000 group-hover:opacity-0 bg-slate-900 z-20">
+                    <p class="text-xs tracking-widest text-slate-500 uppercase">A Memory of Us</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center p-12 text-slate-400 italic z-10">
+                    "The night we promised that the world's rules wouldn't apply to us."
+                </div>
+            </div>
+            <div class="relative group h-[450px] overflow-hidden glass rounded-xl cursor-crosshair">
+                <div class="absolute inset-0 flex items-center justify-center p-8 transition-opacity duration-1000 group-hover:opacity-0 bg-slate-900 z-20">
+                    <p class="text-xs tracking-widest text-slate-500 uppercase">A Promise Broken</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center p-12 text-slate-400 italic z-10">
+                    "The belief that no matter the country, our souls lived in the same place."
+                </div>
+            </div>
+            <div class="relative group h-[450px] overflow-hidden glass rounded-xl cursor-crosshair">
+                <div class="absolute inset-0 flex items-center justify-center p-8 transition-opacity duration-1000 group-hover:opacity-0 bg-slate-900 z-20">
+                    <p class="text-xs tracking-widest text-slate-500 uppercase">The Final Silence</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center p-12 text-slate-400 italic z-10">
+                    "The sleepless night I spent wondering if you are now someone else's."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="final" class="min-h-screen py-32 flex flex-col items-center justify-center bg-black px-6 text-center">
+        <div class="max-w-xl w-full space-y-12">
+            <h2 class="text-3xl serif italic text-slate-300">A Final Prayer to the Unknown</h2>
+            <div class="space-y-6">
+                <p class="text-slate-500 italic text-xl serif">
+                    "Khuda kare ke tumhein woh sab miley jo tum chahti ho,<br>
+                    Magar yaad rakhna, sukoon kisi ka dil tod kar nahi milta."
+                </p>
+                <p class="text-[10px] text-slate-700 tracking-[0.2em] uppercase">
+                    (May God grant you all you desire, but remember, peace is never found by breaking a heart.)
+                </p>
+            </div>
+
+            <div class="mt-16 space-y-6">
+                <p class="text-[10px] text-slate-600 uppercase tracking-[0.3em]">Sign to let the pain rest</p>
+                <div class="relative inline-block w-full">
+                    <canvas id="signature-pad" class="w-full h-48 bg-[#080808] border border-slate-900 rounded cursor-crosshair"></canvas>
+                </div>
+                <button onclick="clearCanvas()" class="text-[9px] text-slate-700 border border-slate-900 px-6 py-2 rounded-full hover:bg-slate-900 hover:text-slate-400 transition uppercase tracking-widest">
+                    Clear Canvas
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center bg-black border-t border-slate-950">
+        <p class="text-[10px] tracking-[0.5em] text-slate-800 uppercase">The End of a Story | S & M</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Signature Pad Logic
+        const canvas = document.getElementById('signature-pad');
+        const ctx = canvas.getContext('2d');
+        let writing = false;
+
+        // Handle Responsive Canvas Size
+        function resizeCanvas() {
+            const ratio = Math.max(window.devicePixelRatio || 1, 1);
+            canvas.width = canvas.offsetWidth * ratio;
+            canvas.height = canvas.offsetHeight * ratio;
+            ctx.scale(ratio, ratio);
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        // Drawing Events
+        canvas.addEventListener('mousedown', startWriting);
+        canvas.addEventListener('mousemove', draw);
+        canvas.addEventListener('mouseup', stopWriting);
+        canvas.addEventListener('touchstart', (e) => {
+            const touch = e.touches[0];
+            const mouseEvent = new MouseEvent("mousedown", {
+                clientX: touch.clientX,
+                clientY: touch.clientY
+            });
+            canvas.dispatchEvent(mouseEvent);
+        }, false);
+
+        canvas.addEventListener('touchend', () => {
+            canvas.dispatchEvent(new MouseEvent("mouseup"));
+        }, false);
+
+        function startWriting(e) {
+            writing = true;
+            draw(e);
+        }
+
+        function stopWriting() {
+            writing = false;
+            ctx.beginPath();
+        }
+
+        function draw(e) {
+            if (!writing) return;
+            ctx.lineWidth = 1.5;
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = '#475569';
+
+            const rect = canvas.getBoundingClientRect();
+            ctx.lineTo(e.clientX - rect.left, e.clientY - rect.top);
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(e.clientX - rect.left, e.clientY - rect.top);
+        }
+
+        function clearCanvas() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-black', 'bg-opacity-90');
+            } else {
+                nav.classList.remove('bg-black', 'bg-opacity-90');
+            }
+        });
+    </script>
+</body>
+</html>
